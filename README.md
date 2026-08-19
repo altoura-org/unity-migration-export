@@ -1,8 +1,7 @@
 # Altoura Migration Export (UPM package)
 
 Unity Editor tool that exports prefabs/scenes into `.altpkg.zip` exchange
-packages for import into the Altoura vNext Scene Manager ("Import Package"
-in the File ribbon tab).
+packages for import from the Altoura vNext Dashboard.
 
 ## Developing and testing
 
@@ -91,8 +90,13 @@ uncompressed, so Draco only reduces package transfer size.
 
 ## Docs
 
-- `Documentation~/unity-vnext-migration-spec.md` — package format spec
-- `Documentation~/asset-migration-walkthrough.md` — end-to-end walkthrough
+- [Unity to vNext 3D Migration SOP](Documentation~/unity-to-vnext-3d-migration-sop.md)
+  — formal model and Timeline migration procedure, validation controls, and
+  acceptance criteria
+- [Unity to vNext migration specification](Documentation~/unity-vnext-migration-spec.md)
+  — package format and technical contract
+- [Asset migration walkthrough](Documentation~/asset-migration-walkthrough.md)
+  — end-to-end team walkthrough
 
 The vNext-side importer spec lives in the Altoura_vNext repo:
-`apps/sceneManager/docs/altoura-package-importer-spec.md`.
+`Docs/altoura-package-importer-spec.md`.
